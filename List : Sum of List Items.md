@@ -10,7 +10,8 @@ To write a Python program that calculates the **sum of all elements** in a list.
 
 ## 🧾 Program
 
-```list=[1,2,-8]
+```
+list=[1,2,-8]
 total=sum(list)
 print(total)
 ```
